@@ -1,8 +1,12 @@
 # Shear Pin Forces & Pressures Calculator
 
-**v2.0.1 | ZeroFlagLabs**
+**v2.0.2 | ZeroFlagLabs**
 
 A portable Windows engineering calculator for estimated minimum and maximum direct shear failure loads of identical pins and optional differential release pressures.
+
+## v2.0.2 dialogue colour maintenance
+
+Application-owned dialogues now use the approved pale blue-grey background, white content panels and matching blue tab palette. Existing geometry, controls, calculation methods and reference data are unchanged.
 
 ## v2.0.1 dialogue consistency maintenance
 
